@@ -19,7 +19,7 @@ local configuration:
 jira init
 ```
 
-Enter details about your Jira instance (including yoru access stoken) at the
+Enter details about your Jira instance (including your access stoken) at the
 prompt and these will be written to the global configuration file
 (`~/.config/jira/config.json`). You can now try out some commands to test your
 credentials:
